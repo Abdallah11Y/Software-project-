@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 class Course:
     def __init__(self, course_code: str, name: str, credit_hours: int, grade: str):
         self.course_code = course_code
@@ -37,7 +36,6 @@ class StudentTracker:
         total_points = sum(c.get_grade_points() * c.credit_hours for c in self.courses)
         total_hours = sum(c.credit_hours for c in self.courses)
         return round(total_points / total_hours, 2) if total_hours > 0 else 0.0
-=======
 import json
 import os
 from models import Course, StudentTracker
@@ -67,4 +65,4 @@ class StorageManager:
     def search_courses(self, tracker: StudentTracker, query: str):
         query = query.lower()
         return [c for c in tracker.courses if query in c.course_code.lower() or query in c.name.lower()]
->>>>>>> origin/development
+
