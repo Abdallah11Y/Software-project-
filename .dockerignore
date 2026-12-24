@@ -1,0 +1,10 @@
+.git
+.venv
+__pycache__
+.pytest_cache
+.coverage
+data
+*.sqlite3*
+data.json
+.env
+.streamlit/secrets.toml
