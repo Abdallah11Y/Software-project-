@@ -26,7 +26,7 @@ Streamlit pages call feature modules and the SQLite Store in webcore.py. models.
 ```bash
 python -m pytest testcore.py tests -v --cov=models --cov=webcore --cov=features --cov-report=term-missing
 ```
-Integration CI run [51584849824](https://github.com/Abdallah11Y/Software-project-/actions/runs/51584849824) reported 28 passed and 99% coverage of selected business modules. UI and deployment require separate verification.
+CI run [51588339307](https://github.com/Abdallah11Y/Software-project-/actions/runs/51588339307) reported 35 passing tests, including seven UI smoke tests, and 99% coverage of selected business modules. [Container delivery run](https://github.com/Abdallah11Y/Software-project-/actions/runs/51589914235) successfully published the tested image. Public hosting still requires verification.
 
 ## Data and deployment
 Set EDUTRACK_DB to a writable persistent SQLite path. Demo workspaces use random session IDs, not authentication; refreshing or reconnecting may create a new workspace. Use fictional records only. Public deployment URL: not yet verified. See [deployment guide](docs/deployment.md).
@@ -35,3 +35,6 @@ Set EDUTRACK_DB to a writable persistent SQLite path. Demo workspaces use random
 Assigned feature owners: Abdullah (edit/delete), Moh (prerequisites/semesters), Omar (prediction/PDF). See linked PRs for actual contributions. Integration and documentation assistance was generated with ChatGPT; team members must review and validate it.
 
 See [SRS](docs/SRS.md), [technical documentation](docs/technical-documentation.md), [diagrams](docs/diagrams/system-models.md) and [Agile records](docs/agile/).
+
+## Docker local demo
+Run `docker compose up --build -d` and open http://localhost:8501. The named volume preserves SQLite files across container replacement. Do not use `docker compose down -v` unless intentionally deleting demo data.
