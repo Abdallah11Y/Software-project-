@@ -20,7 +20,7 @@ jobs:
           python -m pip install -r requirements-dev.txt
           python -m pytest testcore.py tests -v
       - name: Set image name
-        run: echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY,,}" >> "$GITHUB_ENV"
+        run: echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/edutrack" >> "$GITHUB_ENV"
       - name: Build image
         run: docker build -t "$IMAGE:$GITHUB_SHA" -t "$IMAGE:latest" .
       - name: Check container health
