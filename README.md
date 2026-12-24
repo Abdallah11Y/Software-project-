@@ -26,10 +26,10 @@ Streamlit pages call feature modules and the SQLite Store in webcore.py. models.
 ```bash
 python -m pytest testcore.py tests -v --cov=models --cov=webcore --cov=features --cov-report=term-missing
 ```
-CI run [51588339307](https://github.com/Abdallah11Y/Software-project-/actions/runs/51588339307) reported 35 passing tests, including seven UI smoke tests, and 99% coverage of selected business modules. [Container delivery run](https://github.com/Abdallah11Y/Software-project-/actions/runs/51589914235) successfully published the tested image. Public hosting still requires verification.
+CI run [51588339307](https://github.com/Abdallah11Y/Software-project-/actions/runs/51588339307) reported 35 passing tests, including seven UI smoke tests, and 99% coverage of selected business modules. [Container delivery run](https://github.com/Abdallah11Y/Software-project-/actions/runs/51589914235) successfully published the tested image. The team has supplied a public demo URL; independent live verification remains pending.
 
 ## Data and deployment
-Set EDUTRACK_DB to a writable persistent SQLite path. Demo workspaces use random session IDs, not authentication; refreshing or reconnecting may create a new workspace. Use fictional records only. Public deployment URL: not yet verified. See [deployment guide](docs/deployment.md).
+Set EDUTRACK_DB to a writable persistent SQLite path. Demo workspaces use random session IDs, not authentication; refreshing or reconnecting may create a new workspace. Use fictional records only. Public demo (team-provided URL): [EduTrack live app](https://edutrack-academic-planner.streamlit.app/). Independent live verification and hosted SQLite durability remain pending. See [deployment guide](docs/deployment.md).
 
 ## Team and evidence
 Assigned feature owners: Abdullah (edit/delete), Moh (prerequisites/semesters), Omar (prediction/PDF). See linked PRs for actual contributions. Integration and documentation assistance was generated with ChatGPT; team members must review and validate it.
